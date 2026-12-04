@@ -9,7 +9,7 @@ st.set_page_config(
 )
 
 # Título da página
-st.title('Aula 03')
+st.title('Aula Pós 02')
 
 # Descrição da página
 st.subheader('Nesta aula veremos a criação de gráficos estáticos e interativos, seleção de múltiplas '
